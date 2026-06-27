@@ -1,0 +1,4 @@
+repository "The Guard-s Slime Trouble/The Guard-s Slime Trouble@18968252979822@cloud"
+  path "/"
+    br "/main"
+    co "/main"

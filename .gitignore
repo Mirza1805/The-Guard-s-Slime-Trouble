@@ -1,0 +1,12 @@
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+[Bb]uild/
+[Bb]uilds/
+.vscode/
+
+*.csproj
+*.sln
+*.user
